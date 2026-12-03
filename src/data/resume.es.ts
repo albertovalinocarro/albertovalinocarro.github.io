@@ -11,7 +11,7 @@ import type { Resume } from "./types";
 // (resume.es.test.ts) fails whenever resume.ts changes without this file
 // being retranslated — update the translation, then set SOURCE_CV_VERSION to
 // the new hash printed by the failing test.
-export const SOURCE_CV_VERSION = "1o5tcy5";
+export const SOURCE_CV_VERSION = "1nlgro";
 
 export const resumeEs: Resume = {
   name: "Alberto Valiño Carro",
@@ -193,6 +193,18 @@ export const resumeEs: Resume = {
         "Pipeline asíncrono completo: verificación de webhooks con HMAC-SHA256 → control de idempotencia → persistencia con Doctrine → despacho por Messenger → cola en Redis → worker asíncrono → sincronización saliente con WMS/ERP.",
         "Diseño multicliente con servicios etiquetados de Symfony: se añaden clientes nuevos implementando una interfaz y una entrada de configuración, sin tocar la lógica central.",
         "API REST con ámbito por cliente, autenticación Bearer, filtrado y paginación; comandos de consola para panel de estado y reintento de eventos fallidos; logging estructurado con Monolog incluyendo webhook_event_id y duration_ms por entrada.",
+      ],
+    },
+    {
+      name: "Documentation Assistant",
+      url: "https://github.com/albertovalinocarro/documentation-assistant",
+      period: "Oct 2025 – Actualidad",
+      stack: ["Python", "LangChain", "OpenAI", "Pinecone", "Chroma", "Streamlit", "Tavily", "pytest", "GitHub Actions"],
+      summary: "Asistente de chat RAG para documentación técnica y archivos propios, con citas en línea. Reconstruido y ampliado a partir del código base de un curso de LangChain.",
+      points: [
+        "Modo agente: un router LLM elige la estrategia para cada pregunta (solo el modelo, la documentación, tus archivos, ambos o \"enséñame este archivo\"), con salida JSON estructurada.",
+        "Recuperación pensada para la calidad de la respuesta: búsqueda MMR, filtrado por similitud, troceado con metadatos, preguntas acotadas a un archivo y citas [n] clicables enlazadas a un panel de fuentes.",
+        "Interfaz Streamlit con streaming, memoria de conversación y perfiles de chat, un pipeline de ingesta asíncrono (Tavily → Pinecone) y un paquete con CLI probado en CI.",
       ],
     },
   ],
