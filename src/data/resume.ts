@@ -182,6 +182,18 @@ export const resume: Resume = {
         "Client-scoped REST API with Bearer token auth, filtering, pagination; console commands for status dashboard and failed event retry; structured Monolog logging with webhook_event_id and duration_ms per entry.",
       ],
     },
+    {
+      name: "Documentation Assistant",
+      url: "https://github.com/albertovalinocarro/documentation-assistant",
+      period: "Oct 2025 – Present",
+      stack: ["Python", "LangChain", "OpenAI", "Pinecone", "Chroma", "Streamlit", "Tavily", "pytest", "GitHub Actions"],
+      summary: "RAG chat assistant for technical documentation and your own files, with inline citations. Rebuilt and extended from a LangChain course starter.",
+      points: [
+        "Agent mode: an LLM router chooses the strategy per question (model only, the docs, your uploads, both, or \"teach me this file\"), with structured JSON output.",
+        "Retrieval tuned for answer quality: MMR search, similarity-score filtering, chunking with metadata, file-scoped Q&A, and clickable [n] citations linked to a sources panel.",
+        "Streaming Streamlit UI with conversation memory and chat personas, an async ingestion pipeline (Tavily crawl → Pinecone), and a standalone package and CLI tested in CI.",
+      ],
+    },
   ],
   extras: [
     "Fluent in English & Spanish",
