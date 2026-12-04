@@ -60,7 +60,7 @@ export const resumeEs: Resume = {
     "JavaScript / TypeScript",
     "React / Next.js",
     "Vue 3",
-    "Svelte 5 / SvelteKit 2",
+    "Svelte 5 / SvelteKit 3",
     "Diseño de APIs y REST",
     "MySQL / PostgreSQL / MariaDB",
     "Optimización de consultas e indexación",
@@ -163,7 +163,7 @@ export const resumeEs: Resume = {
       name: "Trainer Tracker",
       url: "https://trainer-tracker.com",
       period: "Sep 2025 – Actualidad",
-      stack: ["SvelteKit 2", "Svelte 5", "Laravel 13", "PostgreSQL", "Redis", "Docker", "Railway"],
+      stack: ["SvelteKit 3", "Svelte 5", "Laravel 13", "PostgreSQL", "Redis", "Docker", "Railway"],
       summary: "SaaS full-stack de registro de entrenamientos, construido en solitario desde cero. Frontend con SSR, API REST de backend, desplegado en Railway EU West con auto-despliegue CI/CD en cada push a main.",
       points: [
         "Sistema de doble rol (Atleta / Entrenador) con relaciones mediante tablas pivote: los atletas gestionan entrenamientos, mediciones, plantillas y ejercicios; los entrenadores tienen vista de solo lectura de los datos de sus atletas.",
